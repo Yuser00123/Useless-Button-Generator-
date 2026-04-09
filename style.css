@@ -1,0 +1,30 @@
+body {
+    background: #111;
+    color: #fff;
+    font-family: Comic Sans MS, cursive;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #ff4d4d;
+}
+
+button {
+    margin: 10px;
+    padding: 15px 25px;
+    background: #222;
+    color: white;
+    border: 2px dashed #ff4d4d;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.2) rotate(5deg);
+    background: #ff4d4d;
+}
+
+#button-container {
+    margin-top: 30px;
+}
